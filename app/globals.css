@@ -548,3 +548,9 @@ a.sidebar-class-card:focus-visible { outline: 3px solid var(--blue-strong); outl
 .module-facts div { padding: 12px 14px; border: 1px solid var(--border); border-radius: 12px; }
 .module-facts dt { color: var(--muted); font-size: var(--text-xs); }
 .module-facts dd { margin: 4px 0 0; color: var(--navy); font-size: var(--text-base); font-weight: 700; }
+
+/* QR kode kelas */
+.class-qr { display: grid; justify-items: center; gap: 10px; margin: 6px 0 14px; }
+.class-qr svg { width: min(260px, 70vw); height: auto; border: 2px solid var(--border); border-radius: 14px; }
+.class-qr-code { font-size: var(--text-lg, 18px); letter-spacing: .08em; color: var(--navy); }
+.class-qr-button { margin-top: 8px; width: 100%; min-height: 38px; }
